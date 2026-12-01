@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-030",
+  "service_name": "authorization-service",
+  "version": "3.3.0",
+  "environment": "PRODUCTION",
+  "release_description": "Multiple critical blockers and conditional risks",
+  "code": {
+    "evidence_id": "REL-030-CODE",
+    "changed_files": 40,
+    "affected_services": [
+      "authorization-service"
+    ],
+    "breaking_api_changes": false,
+    "api_compatibility_verified": true,
+    "kafka_schema_compatible": true
+  },
+  "quality": {
+    "evidence_id": "REL-030-QA",
+    "unit_tests_passed": 270,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 40,
+    "integration_tests_failed": 4,
+    "test_coverage_percent": 72.0,
+    "performance_regression_percent": 2.0,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-030-SEC",
+    "critical_vulnerabilities": 2,
+    "high_vulnerabilities": 3,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": false
+  },
+  "infrastructure": {
+    "evidence_id": "REL-030-INFRA",
+    "capacity_verified": true,
+    "dependency_health_verified": true,
+    "database_migration_required": true,
+    "migration_backward_compatible": false,
+    "migration_tested": false
+  },
+  "rollback": {
+    "evidence_id": "REL-030-RB",
+    "rollback_plan_available": null,
+    "rollback_tested": false,
+    "backup_verified": true,
+    "estimated_recovery_minutes": 10
+  }
+}

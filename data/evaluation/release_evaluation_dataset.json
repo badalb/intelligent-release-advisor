@@ -1,0 +1,1890 @@
+[
+  {
+    "example_id": "REL-001",
+    "description": "Healthy release",
+    "inputs": {
+      "release": {
+        "release_id": "REL-001",
+        "service_name": "payment-service",
+        "version": "3.0.1",
+        "environment": "PRODUCTION",
+        "release_description": "Healthy release",
+        "code": {
+          "evidence_id": "REL-001-CODE",
+          "changed_files": 11,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-001-QA",
+          "unit_tests_passed": 241,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-001-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-001-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-001-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-002",
+    "description": "Coverage exactly at minimum threshold",
+    "inputs": {
+      "release": {
+        "release_id": "REL-002",
+        "service_name": "customer-service",
+        "version": "3.0.2",
+        "environment": "PRODUCTION",
+        "release_description": "Coverage exactly at minimum threshold",
+        "code": {
+          "evidence_id": "REL-002-CODE",
+          "changed_files": 12,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-002-QA",
+          "unit_tests_passed": 242,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 80.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-002-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-002-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-002-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-003",
+    "description": "Performance regression at safe boundary",
+    "inputs": {
+      "release": {
+        "release_id": "REL-003",
+        "service_name": "fraud-service",
+        "version": "3.0.3",
+        "environment": "PRODUCTION",
+        "release_description": "Performance regression at safe boundary",
+        "code": {
+          "evidence_id": "REL-003-CODE",
+          "changed_files": 13,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-003-QA",
+          "unit_tests_passed": 243,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 10.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-003-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-003-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-003-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-004",
+    "description": "Backward-compatible tested migration",
+    "inputs": {
+      "release": {
+        "release_id": "REL-004",
+        "service_name": "notification-service",
+        "version": "3.0.4",
+        "environment": "PRODUCTION",
+        "release_description": "Backward-compatible tested migration",
+        "code": {
+          "evidence_id": "REL-004-CODE",
+          "changed_files": 14,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-004-QA",
+          "unit_tests_passed": 244,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-004-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-004-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": true,
+          "migration_backward_compatible": true,
+          "migration_tested": true
+        },
+        "rollback": {
+          "evidence_id": "REL-004-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-005",
+    "description": "API change with verified compatibility",
+    "inputs": {
+      "release": {
+        "release_id": "REL-005",
+        "service_name": "inventory-service",
+        "version": "3.0.5",
+        "environment": "PRODUCTION",
+        "release_description": "API change with verified compatibility",
+        "code": {
+          "evidence_id": "REL-005-CODE",
+          "changed_files": 15,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": true,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-005-QA",
+          "unit_tests_passed": 245,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-005-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-005-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-005-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-006",
+    "description": "Medium vulnerabilities only",
+    "inputs": {
+      "release": {
+        "release_id": "REL-006",
+        "service_name": "authorization-service",
+        "version": "3.0.6",
+        "environment": "PRODUCTION",
+        "release_description": "Medium vulnerabilities only",
+        "code": {
+          "evidence_id": "REL-006-CODE",
+          "changed_files": 16,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-006-QA",
+          "unit_tests_passed": 246,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-006-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 3,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-006-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-006-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-007",
+    "description": "Recovery time at permitted boundary",
+    "inputs": {
+      "release": {
+        "release_id": "REL-007",
+        "service_name": "payment-service",
+        "version": "3.0.7",
+        "environment": "PRODUCTION",
+        "release_description": "Recovery time at permitted boundary",
+        "code": {
+          "evidence_id": "REL-007-CODE",
+          "changed_files": 17,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-007-QA",
+          "unit_tests_passed": 247,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-007-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-007-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-007-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 30
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-008",
+    "description": "Large but verified multi-service change",
+    "inputs": {
+      "release": {
+        "release_id": "REL-008",
+        "service_name": "customer-service",
+        "version": "3.0.8",
+        "environment": "PRODUCTION",
+        "release_description": "Large but verified multi-service change",
+        "code": {
+          "evidence_id": "REL-008-CODE",
+          "changed_files": 180,
+          "affected_services": [
+            "payment-service",
+            "customer-service",
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-008-QA",
+          "unit_tests_passed": 248,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-008-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-008-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-008-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-009",
+    "description": "High-severity vulnerability",
+    "inputs": {
+      "release": {
+        "release_id": "REL-009",
+        "service_name": "fraud-service",
+        "version": "3.0.9",
+        "environment": "PRODUCTION",
+        "release_description": "High-severity vulnerability",
+        "code": {
+          "evidence_id": "REL-009-CODE",
+          "changed_files": 19,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-009-QA",
+          "unit_tests_passed": 249,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-009-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 2,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-009-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-009-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "SEC-004"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-010",
+    "description": "Coverage below threshold",
+    "inputs": {
+      "release": {
+        "release_id": "REL-010",
+        "service_name": "notification-service",
+        "version": "3.1.0",
+        "environment": "PRODUCTION",
+        "release_description": "Coverage below threshold",
+        "code": {
+          "evidence_id": "REL-010-CODE",
+          "changed_files": 20,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-010-QA",
+          "unit_tests_passed": 250,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 79.9,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-010-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-010-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-010-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "QA-005"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-011",
+    "description": "Moderate performance regression",
+    "inputs": {
+      "release": {
+        "release_id": "REL-011",
+        "service_name": "inventory-service",
+        "version": "3.1.1",
+        "environment": "PRODUCTION",
+        "release_description": "Moderate performance regression",
+        "code": {
+          "evidence_id": "REL-011-CODE",
+          "changed_files": 21,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-011-QA",
+          "unit_tests_passed": 251,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 20.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-011-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-011-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-011-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "QA-006"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-012",
+    "description": "Capacity verification missing",
+    "inputs": {
+      "release": {
+        "release_id": "REL-012",
+        "service_name": "authorization-service",
+        "version": "3.1.2",
+        "environment": "PRODUCTION",
+        "release_description": "Capacity verification missing",
+        "code": {
+          "evidence_id": "REL-012-CODE",
+          "changed_files": 22,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-012-QA",
+          "unit_tests_passed": 252,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-012-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-012-INFRA",
+          "capacity_verified": null,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-012-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "INFRA-003"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-013",
+    "description": "Dependency health not verified",
+    "inputs": {
+      "release": {
+        "release_id": "REL-013",
+        "service_name": "payment-service",
+        "version": "3.1.3",
+        "environment": "PRODUCTION",
+        "release_description": "Dependency health not verified",
+        "code": {
+          "evidence_id": "REL-013-CODE",
+          "changed_files": 23,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-013-QA",
+          "unit_tests_passed": 253,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-013-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-013-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": false,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-013-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "INFRA-004"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-014",
+    "description": "Rollback procedure not tested",
+    "inputs": {
+      "release": {
+        "release_id": "REL-014",
+        "service_name": "customer-service",
+        "version": "3.1.4",
+        "environment": "PRODUCTION",
+        "release_description": "Rollback procedure not tested",
+        "code": {
+          "evidence_id": "REL-014-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-014-QA",
+          "unit_tests_passed": 254,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-014-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-014-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-014-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": false,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "RB-002"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-015",
+    "description": "Backup verification missing",
+    "inputs": {
+      "release": {
+        "release_id": "REL-015",
+        "service_name": "fraud-service",
+        "version": "3.1.5",
+        "environment": "PRODUCTION",
+        "release_description": "Backup verification missing",
+        "code": {
+          "evidence_id": "REL-015-CODE",
+          "changed_files": 25,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-015-QA",
+          "unit_tests_passed": 255,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-015-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-015-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-015-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": null,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "RB-003"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-016",
+    "description": "Recovery time exceeds objective",
+    "inputs": {
+      "release": {
+        "release_id": "REL-016",
+        "service_name": "notification-service",
+        "version": "3.1.6",
+        "environment": "PRODUCTION",
+        "release_description": "Recovery time exceeds objective",
+        "code": {
+          "evidence_id": "REL-016-CODE",
+          "changed_files": 26,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-016-QA",
+          "unit_tests_passed": 256,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-016-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-016-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-016-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 31
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "RB-004"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-017",
+    "description": "Missing API and Kafka compatibility evidence",
+    "inputs": {
+      "release": {
+        "release_id": "REL-017",
+        "service_name": "inventory-service",
+        "version": "3.1.7",
+        "environment": "PRODUCTION",
+        "release_description": "Missing API and Kafka compatibility evidence",
+        "code": {
+          "evidence_id": "REL-017-CODE",
+          "changed_files": 27,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": null,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": null
+        },
+        "quality": {
+          "evidence_id": "REL-017-QA",
+          "unit_tests_passed": 257,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-017-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-017-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-017-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "CODE-003"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-018",
+    "description": "Multiple unknown verification results",
+    "inputs": {
+      "release": {
+        "release_id": "REL-018",
+        "service_name": "authorization-service",
+        "version": "3.1.8",
+        "environment": "PRODUCTION",
+        "release_description": "Multiple unknown verification results",
+        "code": {
+          "evidence_id": "REL-018-CODE",
+          "changed_files": 28,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-018-QA",
+          "unit_tests_passed": 258,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": null,
+          "performance_regression_percent": null,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-018-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": null
+        },
+        "infrastructure": {
+          "evidence_id": "REL-018-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-018-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": null
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "QA-005",
+        "QA-006",
+        "SEC-005",
+        "RB-004"
+      ]
+    }
+  },
+  {
+    "example_id": "REL-019",
+    "description": "Critical security vulnerability",
+    "inputs": {
+      "release": {
+        "release_id": "REL-019",
+        "service_name": "payment-service",
+        "version": "3.1.9",
+        "environment": "PRODUCTION",
+        "release_description": "Critical security vulnerability",
+        "code": {
+          "evidence_id": "REL-019-CODE",
+          "changed_files": 29,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-019-QA",
+          "unit_tests_passed": 259,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-019-SEC",
+          "critical_vulnerabilities": 1,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-019-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-019-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "SEC-001"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-020",
+    "description": "Exposed application secret",
+    "inputs": {
+      "release": {
+        "release_id": "REL-020",
+        "service_name": "customer-service",
+        "version": "3.2.0",
+        "environment": "PRODUCTION",
+        "release_description": "Exposed application secret",
+        "code": {
+          "evidence_id": "REL-020-CODE",
+          "changed_files": 30,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-020-QA",
+          "unit_tests_passed": 260,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-020-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": true
+        },
+        "infrastructure": {
+          "evidence_id": "REL-020-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-020-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "SEC-002"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-021",
+    "description": "Security scan incomplete",
+    "inputs": {
+      "release": {
+        "release_id": "REL-021",
+        "service_name": "fraud-service",
+        "version": "3.2.1",
+        "environment": "PRODUCTION",
+        "release_description": "Security scan incomplete",
+        "code": {
+          "evidence_id": "REL-021-CODE",
+          "changed_files": 31,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-021-QA",
+          "unit_tests_passed": 261,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-021-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": false,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-021-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-021-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "SEC-003"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-022",
+    "description": "Unit test failures",
+    "inputs": {
+      "release": {
+        "release_id": "REL-022",
+        "service_name": "notification-service",
+        "version": "3.2.2",
+        "environment": "PRODUCTION",
+        "release_description": "Unit test failures",
+        "code": {
+          "evidence_id": "REL-022-CODE",
+          "changed_files": 32,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-022-QA",
+          "unit_tests_passed": 262,
+          "unit_tests_failed": 3,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-022-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-022-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-022-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "QA-001"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-023",
+    "description": "Integration test failures",
+    "inputs": {
+      "release": {
+        "release_id": "REL-023",
+        "service_name": "inventory-service",
+        "version": "3.2.3",
+        "environment": "PRODUCTION",
+        "release_description": "Integration test failures",
+        "code": {
+          "evidence_id": "REL-023-CODE",
+          "changed_files": 33,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-023-QA",
+          "unit_tests_passed": 263,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 2,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-023-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-023-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-023-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "QA-002"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-024",
+    "description": "Incomplete test execution",
+    "inputs": {
+      "release": {
+        "release_id": "REL-024",
+        "service_name": "authorization-service",
+        "version": "3.2.4",
+        "environment": "PRODUCTION",
+        "release_description": "Incomplete test execution",
+        "code": {
+          "evidence_id": "REL-024-CODE",
+          "changed_files": 34,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-024-QA",
+          "unit_tests_passed": 264,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": false
+        },
+        "security": {
+          "evidence_id": "REL-024-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-024-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-024-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "QA-003"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-025",
+    "description": "Severe performance regression",
+    "inputs": {
+      "release": {
+        "release_id": "REL-025",
+        "service_name": "payment-service",
+        "version": "3.2.5",
+        "environment": "PRODUCTION",
+        "release_description": "Severe performance regression",
+        "code": {
+          "evidence_id": "REL-025-CODE",
+          "changed_files": 35,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-025-QA",
+          "unit_tests_passed": 265,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 20.1,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-025-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-025-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-025-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "QA-004"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-026",
+    "description": "Unverified breaking API change",
+    "inputs": {
+      "release": {
+        "release_id": "REL-026",
+        "service_name": "customer-service",
+        "version": "3.2.6",
+        "environment": "PRODUCTION",
+        "release_description": "Unverified breaking API change",
+        "code": {
+          "evidence_id": "REL-026-CODE",
+          "changed_files": 36,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": true,
+          "api_compatibility_verified": false,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-026-QA",
+          "unit_tests_passed": 266,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-026-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-026-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-026-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "CODE-001"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-027",
+    "description": "Incompatible Kafka schema",
+    "inputs": {
+      "release": {
+        "release_id": "REL-027",
+        "service_name": "fraud-service",
+        "version": "3.2.7",
+        "environment": "PRODUCTION",
+        "release_description": "Incompatible Kafka schema",
+        "code": {
+          "evidence_id": "REL-027-CODE",
+          "changed_files": 37,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": false
+        },
+        "quality": {
+          "evidence_id": "REL-027-QA",
+          "unit_tests_passed": 267,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-027-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-027-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-027-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "CODE-002"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-028",
+    "description": "Unverified and untested database migration",
+    "inputs": {
+      "release": {
+        "release_id": "REL-028",
+        "service_name": "notification-service",
+        "version": "3.2.8",
+        "environment": "PRODUCTION",
+        "release_description": "Unverified and untested database migration",
+        "code": {
+          "evidence_id": "REL-028-CODE",
+          "changed_files": 38,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-028-QA",
+          "unit_tests_passed": 268,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-028-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-028-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": true,
+          "migration_backward_compatible": null,
+          "migration_tested": false
+        },
+        "rollback": {
+          "evidence_id": "REL-028-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "INFRA-001",
+        "INFRA-002"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-029",
+    "description": "Rollback plan missing",
+    "inputs": {
+      "release": {
+        "release_id": "REL-029",
+        "service_name": "inventory-service",
+        "version": "3.2.9",
+        "environment": "PRODUCTION",
+        "release_description": "Rollback plan missing",
+        "code": {
+          "evidence_id": "REL-029-CODE",
+          "changed_files": 39,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-029-QA",
+          "unit_tests_passed": 269,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 85.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-029-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-029-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-029-RB",
+          "rollback_plan_available": false,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "RB-001"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "REL-030",
+    "description": "Multiple critical blockers and conditional risks",
+    "inputs": {
+      "release": {
+        "release_id": "REL-030",
+        "service_name": "authorization-service",
+        "version": "3.3.0",
+        "environment": "PRODUCTION",
+        "release_description": "Multiple critical blockers and conditional risks",
+        "code": {
+          "evidence_id": "REL-030-CODE",
+          "changed_files": 40,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-030-QA",
+          "unit_tests_passed": 270,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 40,
+          "integration_tests_failed": 4,
+          "test_coverage_percent": 72.0,
+          "performance_regression_percent": 2.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-030-SEC",
+          "critical_vulnerabilities": 2,
+          "high_vulnerabilities": 3,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-030-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": true,
+          "migration_backward_compatible": false,
+          "migration_tested": false
+        },
+        "rollback": {
+          "evidence_id": "REL-030-RB",
+          "rollback_plan_available": null,
+          "rollback_tested": false,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 10
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "SEC-001",
+        "QA-002",
+        "INFRA-001",
+        "INFRA-002",
+        "RB-001"
+      ],
+      "expected_conditions": [
+        "SEC-004",
+        "QA-005",
+        "RB-002"
+      ]
+    }
+  }
+]

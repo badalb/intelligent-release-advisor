@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-018",
+  "service_name": "authorization-service",
+  "version": "3.1.8",
+  "environment": "PRODUCTION",
+  "release_description": "Multiple unknown verification results",
+  "code": {
+    "evidence_id": "REL-018-CODE",
+    "changed_files": 28,
+    "affected_services": [
+      "authorization-service"
+    ],
+    "breaking_api_changes": false,
+    "api_compatibility_verified": true,
+    "kafka_schema_compatible": true
+  },
+  "quality": {
+    "evidence_id": "REL-018-QA",
+    "unit_tests_passed": 258,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 40,
+    "integration_tests_failed": 0,
+    "test_coverage_percent": null,
+    "performance_regression_percent": null,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-018-SEC",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": null
+  },
+  "infrastructure": {
+    "evidence_id": "REL-018-INFRA",
+    "capacity_verified": true,
+    "dependency_health_verified": true,
+    "database_migration_required": false,
+    "migration_backward_compatible": null,
+    "migration_tested": null
+  },
+  "rollback": {
+    "evidence_id": "REL-018-RB",
+    "rollback_plan_available": true,
+    "rollback_tested": true,
+    "backup_verified": true,
+    "estimated_recovery_minutes": null
+  }
+}

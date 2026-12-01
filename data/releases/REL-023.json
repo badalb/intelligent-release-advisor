@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-023",
+  "service_name": "inventory-service",
+  "version": "3.2.3",
+  "environment": "PRODUCTION",
+  "release_description": "Integration test failures",
+  "code": {
+    "evidence_id": "REL-023-CODE",
+    "changed_files": 33,
+    "affected_services": [
+      "inventory-service"
+    ],
+    "breaking_api_changes": false,
+    "api_compatibility_verified": true,
+    "kafka_schema_compatible": true
+  },
+  "quality": {
+    "evidence_id": "REL-023-QA",
+    "unit_tests_passed": 263,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 40,
+    "integration_tests_failed": 2,
+    "test_coverage_percent": 85.0,
+    "performance_regression_percent": 2.0,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-023-SEC",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": false
+  },
+  "infrastructure": {
+    "evidence_id": "REL-023-INFRA",
+    "capacity_verified": true,
+    "dependency_health_verified": true,
+    "database_migration_required": false,
+    "migration_backward_compatible": null,
+    "migration_tested": null
+  },
+  "rollback": {
+    "evidence_id": "REL-023-RB",
+    "rollback_plan_available": true,
+    "rollback_tested": true,
+    "backup_verified": true,
+    "estimated_recovery_minutes": 10
+  }
+}

@@ -1,0 +1,29 @@
+
+# LangGraph orchestration
+langgraph>=1.0,<2.0
+langgraph-checkpoint-sqlite>=3.0,<4.0
+
+# LangChain and model integration
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-openai>=1.0,<2.0
+
+# Observability and evaluation
+langsmith>=0.4,<1.0
+
+# Configuration and validation
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+python-dotenv>=1.0,<2.0
+
+# API
+fastapi>=0.115,<1.0
+uvicorn>=0.34,<1.0
+
+# User interface
+streamlit>=1.40,<2.0
+pandas>=2.0,<4.0
+
+# Testing
+pytest>=8.0,<10.0
+pytest-asyncio>=0.24,<2.0
