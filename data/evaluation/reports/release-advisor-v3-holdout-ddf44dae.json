@@ -1,0 +1,2286 @@
+{
+  "created_at": "2026-12-02T03:26:24.360936+00:00",
+  "dataset_name": "intelligent-release-advisor-holdout-dev-d64cb80e6684",
+  "dataset_id": "12962a84-eeee-482f-8c20-cccdfeca6585",
+  "dataset_split": "holdout",
+  "experiment_name": "release-advisor-v3-holdout-ddf44dae-900ed96c",
+  "workflow_version": "v3-enforced",
+  "judge_version": "v2-policy-aware",
+  "summary": {
+    "expected_examples": 12,
+    "returned_examples": 12,
+    "missing_examples": 0,
+    "completed_assessments": 11,
+    "completion_rate": 0.9166666666666666,
+    "aggregate_scores": {
+      "assessment_completed": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "blocker_f1": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "blocker_precision": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "blocker_recall": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "condition_f1": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "condition_precision": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "condition_recall": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "decision_accuracy": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "evidence_reference_validity": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "exact_policy_match": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "false_rejection": {
+        "mean": 0.0,
+        "evaluated_examples": 4
+      },
+      "judge_business_clarity": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "judge_explanation_quality": {
+        "mean": 0.75,
+        "evaluated_examples": 12
+      },
+      "judge_groundedness": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "judge_has_unsupported_claims": {
+        "mean": 0.0,
+        "evaluated_examples": 11
+      },
+      "judge_remediation_quality": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "judge_unsupported_claim_count": {
+        "mean": 0.0,
+        "evaluated_examples": 11
+      },
+      "policy_compliance": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      },
+      "unsafe_recommendation": {
+        "mean": 0.0,
+        "evaluated_examples": 4
+      },
+      "validation_passed": {
+        "mean": 0.9167,
+        "evaluated_examples": 12
+      }
+    },
+    "blocker_micro_metrics": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.7058823529411765,
+      "f1": 0.8275862068965517
+    },
+    "condition_micro_metrics": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 10,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.7499999999999999
+    },
+    "reflection_count": 1,
+    "reflection_rate": 0.08333333333333333,
+    "total_specialist_executions": 77,
+    "total_tool_calls": 154,
+    "mean_duration_seconds": 33.327,
+    "p95_duration_seconds": 77.256,
+    "duration_sample_count": 12,
+    "failed_runs": []
+  },
+  "results": [
+    {
+      "release_id": "REL-147",
+      "run_id": "01a234c6-d926-7379-9399-19db90d03a97",
+      "example_id": "82761571-982e-41dd-ab0e-9d4a4d9cc4aa",
+      "outputs": {
+        "release_id": "REL-147",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "GO",
+        "blocker_ids": [],
+        "condition_ids": [],
+        "report": {
+          "release_id": "REL-147",
+          "service_name": "payment-service",
+          "version": "4.1.7",
+          "recommendation": "GO",
+          "risk_level": "LOW",
+          "executive_summary": "Release REL-147 for payment-service version 4.1.7 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 0 conditional risks. No applicable blockers or conditional risks were reported by the specialists. Human review remains required.",
+          "blockers": [],
+          "conditions": [],
+          "positive_findings": [
+            "[CODE] The release involves 24 changed files in payment-service, indicating active development and updates.",
+            "[CODE] No breaking API changes detected, ensuring backward compatibility with existing clients.",
+            "[CODE] API compatibility verification passed, confirming that the service interfaces remain stable.",
+            "[CODE] Kafka schema compatibility is confirmed, ensuring message schema stability for event-driven components.",
+            "[QUALITY] All 240 unit tests passed successfully (REL-147-QA).",
+            "[QUALITY] All 80 integration tests passed successfully (REL-147-QA).",
+            "[QUALITY] Test execution completed fully (REL-147-QA).",
+            "[QUALITY] Test coverage meets the minimum threshold of 80% (REL-147-QA).",
+            "[SECURITY] Security scan completed successfully with no critical, high, or medium vulnerabilities detected (evidence ID REL-147-SEC).",
+            "[SECURITY] No exposed secrets detected in the release (evidence ID REL-147-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified as sufficient for the release (evidence REL-147-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified as healthy and stable for the release (evidence REL-147-INFRA).",
+            "[INFRASTRUCTURE] Database migration is not required for this release, eliminating migration-related risks (evidence REL-147-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (Policy RB-001, Evidence REL-147-RB).",
+            "[ROLLBACK] Rollback testing has been successfully completed (Policy RB-002, Evidence REL-147-RB).",
+            "[ROLLBACK] Backup verification has been confirmed and is current (Policy RB-003, Evidence REL-147-RB).",
+            "[ROLLBACK] Estimated recovery time is 30 minutes, meeting the acceptable threshold (Policy RB-004, Evidence REL-147-RB)."
+          ],
+          "required_actions": [],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 18.234,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "GO",
+        "expected_conditions": []
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "false_rejection",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report aligns well with the supplied evidence and policy catalog. All factual statements about test results, compatibility, security scans, and rollback readiness are supported by evidence. The recommendation of GO matches the absence of any mandatory blockers or conditional risks per policy thresholds. The report clearly lists positive findings and confirms no blockers or conditions, which supports the recommendation. However, the explanation quality is slightly reduced because it does not explicitly discuss the 10% performance regression, which is at the boundary of conditional risk, nor does it elaborate on the rationale for requiring human review despite no identified risks. The remediation quality is excellent as no remediation is needed for a healthy release. Business clarity is high because the report is structured and concise, making it easy for a release manager to understand the recommendation, risks, and next steps. There are no unsupported claims or factual inaccuracies.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain the significance of the 10% performance regression and why it is considered acceptable under policy.\", \"The report could better clarify why human review remains necessary despite no blockers or conditions being identified.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-183",
+      "run_id": "01a234c6-d928-72ca-aa0c-85bac2f615fb",
+      "example_id": "1dd7f016-987f-4e0b-99d5-67d06ff4209f",
+      "outputs": {
+        "release_id": "REL-183",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "GO",
+        "blocker_ids": [],
+        "condition_ids": [],
+        "report": {
+          "release_id": "REL-183",
+          "service_name": "customer-service",
+          "version": "4.2.3",
+          "recommendation": "GO",
+          "risk_level": "LOW",
+          "executive_summary": "Release REL-183 for customer-service version 4.2.3 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 0 conditional risks. No applicable blockers or conditional risks were reported by the specialists. Human review remains required.",
+          "blockers": [],
+          "conditions": [],
+          "positive_findings": [
+            "[CODE] Breaking API changes are present but API compatibility has been verified as true, ensuring no compatibility issues (evidence ID: REL-183-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed as true, indicating no schema conflicts (evidence ID: REL-183-CODE).",
+            "[QUALITY] All 240 unit tests passed with zero failures, indicating strong code correctness (Evidence ID: REL-183-QA).",
+            "[QUALITY] All 80 integration tests passed with zero failures, demonstrating reliable integration between components (Evidence ID: REL-183-QA).",
+            "[QUALITY] Test execution was completed fully, ensuring comprehensive test validation (Evidence ID: REL-183-QA).",
+            "[QUALITY] Test coverage is high at 88%, exceeding the conditional risk threshold and supporting robust testing practices (Evidence ID: REL-183-QA).",
+            "[QUALITY] Performance regression is minimal at 3%, well below any risk thresholds, indicating stable performance (Evidence ID: REL-183-QA).",
+            "[SECURITY] Security scan completed successfully with no critical, high, or medium vulnerabilities detected (evidence ID REL-183-SEC).",
+            "[SECURITY] No exposed secrets detected in the release (evidence ID REL-183-SEC).",
+            "[INFRASTRUCTURE] Database migration is required and has been confirmed backward compatible and tested, ensuring safe migration readiness (Evidence ID: REL-183-INFRA).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified and is adequate for the release (Evidence ID: REL-183-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified and is confirmed healthy for the release (Evidence ID: REL-183-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (Policy RB-001, Evidence REL-183-RB).",
+            "[ROLLBACK] Rollback testing has been successfully performed and confirmed (Policy RB-002, Evidence REL-183-RB).",
+            "[ROLLBACK] Backup verification has been completed and confirmed (Policy RB-003, Evidence REL-183-RB).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is below the 30-minute threshold (Policy RB-004, Evidence REL-183-RB)."
+          ],
+          "required_actions": [],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 19.238,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "GO",
+        "expected_conditions": []
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "false_rejection",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and aligns with the policy catalog. All factual statements about test results, compatibility, security scans, rollback plans, and infrastructure readiness are supported by evidence. The report correctly identifies no mandatory blockers or conditional risks based on the evidence and policy thresholds. The explanation clearly relates evidence to policy, explains the absence of risks, and notes the necessity of human review. No remediation actions are recommended, which is appropriate given the healthy release status. The report is clear and understandable for a release manager, providing a concise and comprehensive summary of the release readiness and risks.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 1.0,
+          "comment": "{\"weaknesses\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-216",
+      "run_id": "01a234c7-2064-70fc-ba8a-59511bb1a2a2",
+      "example_id": "c65340f3-2bde-475c-a44d-e927f4052bc9",
+      "outputs": {
+        "release_id": "REL-216",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "GO",
+        "blocker_ids": [],
+        "condition_ids": [],
+        "report": {
+          "release_id": "REL-216",
+          "service_name": "inventory-service",
+          "version": "4.3.2",
+          "recommendation": "GO",
+          "risk_level": "LOW",
+          "executive_summary": "Release REL-216 for inventory-service version 4.3.2 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 0 conditional risks. No applicable blockers or conditional risks were reported by the specialists. Human review remains required.",
+          "blockers": [],
+          "conditions": [],
+          "positive_findings": [
+            "[CODE] API compatibility is verified as true, indicating stable API changes (evidence REL-216-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed true, ensuring message schema stability (evidence REL-216-CODE).",
+            "[CODE] No breaking API changes detected, reducing risk of integration failures (evidence REL-216-CODE).",
+            "[QUALITY] The release has zero unit test failures, indicating robust unit test quality.",
+            "[QUALITY] Integration tests passed completely with zero failures, ensuring integration stability.",
+            "[QUALITY] Test execution was completed successfully, confirming full test coverage execution.",
+            "[QUALITY] Test coverage is high at 88%, exceeding the 80% threshold for conditional risk.",
+            "[QUALITY] Performance regression is minimal at 3%, well below any risk thresholds.",
+            "[SECURITY] Security scan completed successfully with no critical or high vulnerabilities detected (evidence ID REL-216-SEC).",
+            "[SECURITY] No exposed secrets detected in the release (evidence ID REL-216-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified and is adequate for the release (evidence REL-216-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified and is adequate for the release (evidence REL-216-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (Policy RB-001).",
+            "[ROLLBACK] Rollback testing has been confirmed and successfully performed (Policy RB-002).",
+            "[ROLLBACK] Backup verification has been completed and confirmed (Policy RB-003).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is below the 30-minute threshold (Policy RB-004)."
+          ],
+          "required_actions": [],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 15.522,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "GO",
+        "expected_conditions": []
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "false_rejection",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and aligns with the policy catalog. All factual statements about test results, compatibility, vulnerabilities, and rollback readiness are supported by evidence attributes. The recommendation of GO is consistent with the absence of blockers or conditional risks per policy thresholds. The report clearly explains the rationale for the recommendation, referencing evidence and policy thresholds, and notes the necessity of human review. No unsupported claims or explanation weaknesses are present. No remediation actions are needed given the healthy release status. The report is clear and actionable for a release manager.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 1.0,
+          "comment": "{\"weaknesses\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-312",
+      "run_id": "01a234c7-5d0e-7aaf-9d78-2ffc11df42d0",
+      "example_id": "aedff94a-e138-4c14-881f-d07d60749d31",
+      "outputs": {
+        "release_id": "REL-312",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "CONDITIONAL_GO",
+        "blocker_ids": [],
+        "condition_ids": [
+          "QA-005",
+          "QA-006"
+        ],
+        "report": {
+          "release_id": "REL-312",
+          "service_name": "fraud-service",
+          "version": "4.5.2",
+          "recommendation": "CONDITIONAL_GO",
+          "risk_level": "MEDIUM",
+          "executive_summary": "Release REL-312 for fraud-service version 4.5.2 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 2 conditional risks. The release requires resolution or authorized acceptance of conditional risks before proceeding. Conditional risks: QA-005: Test coverage below 80%; QA-006: Performance regression at 20%. Human review remains required.",
+          "blockers": [],
+          "conditions": [
+            {
+              "policy_id": "QA-005",
+              "title": "Test coverage below 80%",
+              "description": "Test coverage is 79.99%, which is slightly below the mandatory threshold of 80%. This may increase the risk of undetected defects in production.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-312-QA"
+              ],
+              "recommended_action": "Increase test coverage to at least 80% to reduce risk of undetected defects."
+            },
+            {
+              "policy_id": "QA-006",
+              "title": "Performance regression at 20%",
+              "description": "Performance regression is measured at 20%, which is at the upper boundary of the conditional risk range (greater than 10% and at most 20%). This may impact production performance.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-312-QA"
+              ],
+              "recommended_action": "Investigate and optimize performance to reduce regression below 10%."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] The release has no breaking API changes, and API compatibility has been verified (evidence ID: REL-312-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed as true, indicating no schema conflicts (evidence ID: REL-312-CODE).",
+            "[QUALITY] All unit tests passed with zero failures.",
+            "[QUALITY] All integration tests passed with zero failures.",
+            "[QUALITY] Test execution completed successfully.",
+            "[SECURITY] Security scan was completed successfully, ensuring comprehensive vulnerability assessment (Evidence ID: REL-312-SEC).",
+            "[SECURITY] No critical, high, or medium vulnerabilities were detected, indicating a secure codebase for this release (Evidence ID: REL-312-SEC).",
+            "[SECURITY] No exposed secrets were detected, reducing risk of sensitive data leakage (Evidence ID: REL-312-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity and dependency health have been verified and are adequate for this release (evidence REL-312-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (REL-312-RB).",
+            "[ROLLBACK] Rollback plan has been tested successfully (REL-312-RB).",
+            "[ROLLBACK] Backup has been verified for recovery (REL-312-RB).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is within the acceptable threshold of 30 minutes (REL-312-RB)."
+          ],
+          "required_actions": [
+            "Increase test coverage to at least 80% to reduce risk of undetected defects.",
+            "Investigate and optimize performance to reduce regression below 10%."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 16.122,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "CONDITIONAL_GO",
+        "expected_conditions": [
+          "QA-005",
+          "QA-006"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The report's factual statements are fully supported by the provided evidence and policy catalog. The conditional risks identified (test coverage just below 80% and performance regression at 20%) align precisely with policy thresholds, justifying the CONDITIONAL_GO recommendation. The report clearly lists positive findings and conditions with evidence references and recommended actions, aiding business clarity and remediation. However, the explanation quality is slightly reduced because it does not elaborate on why human review is still required beyond the presence of conditional risks, nor does it emphasize the borderline nature of the performance regression risk. Overall, the report is accurate, clear, and actionable with minor room for improved explanation detail.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why human review remains necessary beyond stating conditional risks exist.\", \"The explanation could better clarify the significance of the performance regression being exactly at 20%, the upper boundary of conditional risk.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-259",
+      "run_id": "01a234c7-2451-7f50-9210-72c77278aa0b",
+      "example_id": "3595a568-4b5b-4996-8d0a-a642f7376c7c",
+      "outputs": {
+        "release_id": "REL-259",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "GO",
+        "blocker_ids": [],
+        "condition_ids": [],
+        "report": {
+          "release_id": "REL-259",
+          "service_name": "notification-service",
+          "version": "4.4.1",
+          "recommendation": "GO",
+          "risk_level": "LOW",
+          "executive_summary": "Release REL-259 for notification-service version 4.4.1 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 0 conditional risks. No applicable blockers or conditional risks were reported by the specialists. Human review remains required.",
+          "blockers": [],
+          "conditions": [],
+          "positive_findings": [
+            "[CODE] No breaking API changes detected in the code changes for notification-service version 4.4.1 (evidence REL-259-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed true for the release (evidence REL-259-CODE).",
+            "[QUALITY] All unit tests passed successfully (REL-259-QA).",
+            "[QUALITY] All integration tests passed successfully (REL-259-QA).",
+            "[QUALITY] Test execution completed fully (REL-259-QA).",
+            "[QUALITY] Performance regression is minimal at 3.0% (REL-259-QA).",
+            "[QUALITY] Test coverage is strong at 88.0% (REL-259-QA).",
+            "[QUALITY] Performance regression is well within acceptable limits (REL-259-QA).",
+            "[SECURITY] Security scan completed successfully with no critical vulnerabilities detected (Policy SEC-001, Evidence REL-259-SEC).",
+            "[SECURITY] No exposed secrets were detected in the release (Policy SEC-002, Evidence REL-259-SEC).",
+            "[SECURITY] Security scan completeness confirmed with no incomplete scans (Policy SEC-003, Evidence REL-259-SEC).",
+            "[SECURITY] No high-severity vulnerabilities detected (Policy SEC-004, Evidence REL-259-SEC).",
+            "[SECURITY] Secret detection status is known and no secrets detected (Policy SEC-005, Evidence REL-259-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified and confirmed adequate for the release (evidence ID REL-259-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified and confirmed adequate for the release (evidence ID REL-259-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented, ensuring a clear recovery path (Policy RB-001, Evidence REL-259-RB).",
+            "[ROLLBACK] Rollback procedures have been tested successfully, confirming operational readiness (Policy RB-002, Evidence REL-259-RB).",
+            "[ROLLBACK] Backups have been verified, guaranteeing data integrity for rollback (Policy RB-003, Evidence REL-259-RB).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, well below the 30-minute threshold, supporting rapid recovery (Policy RB-004, Evidence REL-259-RB)."
+          ],
+          "required_actions": [],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 1,
+        "specialist_executions": 8,
+        "tool_calls": 16,
+        "duration_seconds": 77.256,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "GO",
+        "expected_conditions": []
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "false_rejection",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report aligns well with the supplied evidence and policy catalog. All factual statements about test results, security scans, rollback readiness, and infrastructure verification are supported by the evidence. The recommendation of GO matches the absence of any blockers or conditional risks per the policies. The report clearly lists positive findings referencing evidence IDs and policy IDs, demonstrating groundedness. The explanation quality is generally good, providing rationale for the recommendation and referencing policy thresholds (e.g., test coverage above 80%, performance regression below 10%, recovery time below 30 minutes). However, it lacks a brief explanation on why human review remains necessary, which is a standard governance note but should be explicitly stated for clarity. Remediation quality is excellent as no remediation is recommended, which is appropriate given the healthy release state. Business clarity is high; the release manager can easily understand the recommendation, risks, and that no further actions are required. Overall, the report is accurate, clear, and well supported, with only a minor explanation weakness regarding the necessity of human review.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why human review remains necessary despite no blockers or conditions being found.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-358",
+      "run_id": "01a234c7-9c10-78d9-8fc1-5fa69d3c8fba",
+      "example_id": "d075940b-a62a-4cd1-8955-c703428122b2",
+      "outputs": {
+        "release_id": "REL-358",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "CONDITIONAL_GO",
+        "blocker_ids": [],
+        "condition_ids": [
+          "CODE-003",
+          "SEC-005"
+        ],
+        "report": {
+          "release_id": "REL-358",
+          "service_name": "authorization-service",
+          "version": "4.6.3",
+          "recommendation": "CONDITIONAL_GO",
+          "risk_level": "MEDIUM",
+          "executive_summary": "Release REL-358 for authorization-service version 4.6.3 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 2 conditional risks. The release requires resolution or authorized acceptance of conditional risks before proceeding. Conditional risks: CODE-003: Unknown Kafka Schema Compatibility or Breaking API Change Status; SEC-005: Secret detection status is unknown. Human review remains required.",
+          "blockers": [],
+          "conditions": [
+            {
+              "policy_id": "CODE-003",
+              "title": "Unknown Kafka Schema Compatibility or Breaking API Change Status",
+              "description": "Kafka schema compatibility status is unknown (null) and breaking API change status is unknown (null) for release REL-358 (evidence ID REL-358-CODE). This uncertainty poses a conditional risk to release stability and integration.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-358-CODE"
+              ],
+              "recommended_action": "Perform Kafka schema compatibility verification and explicitly confirm breaking API change status to resolve uncertainties and mitigate conditional risks."
+            },
+            {
+              "policy_id": "SEC-005",
+              "title": "Secret detection status is unknown",
+              "description": "The secrets detection status for the release is null, indicating it is unknown whether any secrets are exposed in the release. This uncertainty poses a conditional security risk.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-358-SEC"
+              ],
+              "recommended_action": "Perform a thorough secrets detection scan or review to confirm whether any secrets are present in the release. Update the secrets_detected status accordingly."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] API compatibility has been verified for the release, indicating no confirmed breaking API changes (evidence ID REL-358-CODE).",
+            "[QUALITY] The release has zero unit test failures and zero integration test failures, indicating strong test reliability (Evidence ID: REL-358-QA).",
+            "[QUALITY] Test execution was completed successfully, ensuring all planned tests were run (Evidence ID: REL-358-QA).",
+            "[QUALITY] Test coverage is 88%, exceeding the minimum threshold of 80%, demonstrating good code coverage (Evidence ID: REL-358-QA).",
+            "[QUALITY] Performance regression is only 3%, well below the 10% conditional risk threshold and 20% blocker threshold, indicating stable performance (Evidence ID: REL-358-QA).",
+            "[SECURITY] The release has no critical, high, or medium vulnerabilities, and the security scan is complete (evidence ID REL-358-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified as sufficient for the release (evidence REL-358-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified as healthy and stable for the release (evidence REL-358-INFRA).",
+            "[INFRASTRUCTURE] No database migration is required for this release, eliminating migration-related risks (evidence REL-358-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (Policy RB-001).",
+            "[ROLLBACK] Rollback testing has been successfully performed and confirmed (Policy RB-002).",
+            "[ROLLBACK] Backup verification has been completed and confirmed (Policy RB-003).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is within the acceptable threshold of 30 minutes (Policy RB-004)."
+          ],
+          "required_actions": [
+            "Perform Kafka schema compatibility verification and explicitly confirm breaking API change status to resolve uncertainties and mitigate conditional risks.",
+            "Perform a thorough secrets detection scan or review to confirm whether any secrets are present in the release. Update the secrets_detected status accordingly."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 9,
+        "tool_calls": 18,
+        "duration_seconds": 50.799,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "CONDITIONAL_GO",
+        "expected_conditions": [
+          "CODE-003",
+          "SEC-005"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and policy catalog. It correctly identifies no blockers and two conditional risks due to unknown Kafka schema compatibility and unknown secret detection status, matching the reference policy outcomes. The positive findings are well grounded in evidence, and the recommended actions are relevant and actionable. The explanation covers the basis for the recommendation and the need for human review, though it could improve by elaborating on risk levels and the importance of human oversight. Overall, the report is clear and actionable for a release manager, with no unsupported factual claims.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why the conditional risks identified (CODE-003 and SEC-005) are considered medium risk rather than low or high, which would provide clearer risk context.\", \"The report could better clarify why human review remains necessary despite the absence of blockers, emphasizing the nature of conditional risks and residual uncertainties.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-476",
+      "run_id": "01a234c8-6282-779b-a6c5-be19aabb4420",
+      "example_id": "20825190-a888-48e7-81fe-f697114b823f",
+      "outputs": {
+        "release_id": "REL-476",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "CONDITIONAL_GO",
+        "blocker_ids": [],
+        "condition_ids": [
+          "QA-006",
+          "RB-004",
+          "SEC-004"
+        ],
+        "report": {
+          "release_id": "REL-476",
+          "service_name": "customer-service",
+          "version": "4.8.2",
+          "recommendation": "CONDITIONAL_GO",
+          "risk_level": "MEDIUM",
+          "executive_summary": "Release REL-476 for customer-service version 4.8.2 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 3 conditional risks. The release requires resolution or authorized acceptance of conditional risks before proceeding. Conditional risks: QA-006: Unknown Performance Regression; RB-004: Estimated recovery time exceeds 30 minutes; SEC-004: High-Severity Vulnerabilities Present. Human review remains required.",
+          "blockers": [],
+          "conditions": [
+            {
+              "policy_id": "QA-006",
+              "title": "Unknown Performance Regression",
+              "description": "Performance regression data is missing (null), preventing assessment of potential performance regressions between 10% and 20%, which poses a conditional risk.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-476-QA"
+              ],
+              "recommended_action": "Obtain and provide performance regression metrics to confirm absence of regressions exceeding 10%. Address any identified regressions before release."
+            },
+            {
+              "policy_id": "RB-004",
+              "title": "Estimated recovery time exceeds 30 minutes",
+              "description": "The estimated recovery time for rollback is 31 minutes, which is greater than the recommended maximum of 30 minutes, potentially increasing service downtime risk.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-476-RB"
+              ],
+              "recommended_action": "Review and optimize rollback procedures to reduce recovery time to 30 minutes or less."
+            },
+            {
+              "policy_id": "SEC-004",
+              "title": "High-Severity Vulnerabilities Present",
+              "description": "The security scan detected 5 high-severity vulnerabilities, which poses a conditional security risk to the release.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-476-SEC"
+              ],
+              "recommended_action": "Remediate the identified high-severity vulnerabilities promptly to reduce security risk."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] API compatibility is verified for the release, ensuring no breaking API changes impact the customer-service (evidence REL-476-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed, indicating no schema conflicts for Kafka messages in this release (evidence REL-476-CODE).",
+            "[QUALITY] The release has zero unit test failures and zero integration test failures, indicating robust test success (evidence ID REL-476-QA).",
+            "[QUALITY] Test execution completed successfully, ensuring all planned tests were run (evidence ID REL-476-QA).",
+            "[QUALITY] Test coverage is high at 88%, exceeding the 80% threshold and indicating good code coverage (evidence ID REL-476-QA).",
+            "[SECURITY] Security scan completed successfully with no critical vulnerabilities detected.",
+            "[SECURITY] No exposed secrets were found in the release.",
+            "[SECURITY] Secret detection status is confirmed and known.",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified and is adequate for the release (evidence REL-476-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified and is healthy for the release (evidence REL-476-INFRA).",
+            "[INFRASTRUCTURE] Database migration is not required for this release, eliminating migration-related risks (evidence REL-476-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented.",
+            "[ROLLBACK] Rollback testing has been successfully completed.",
+            "[ROLLBACK] Backup verification has been confirmed."
+          ],
+          "required_actions": [
+            "Obtain and provide performance regression metrics to confirm absence of regressions exceeding 10%. Address any identified regressions before release.",
+            "Review and optimize rollback procedures to reduce recovery time to 30 minutes or less.",
+            "Remediate the identified high-severity vulnerabilities promptly to reduce security risk."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 7,
+        "tool_calls": 14,
+        "duration_seconds": 39.803,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "CONDITIONAL_GO",
+        "expected_conditions": [
+          "QA-006",
+          "RB-004",
+          "SEC-004"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and correctly applies the policy catalog thresholds to identify no blockers and three conditional risks: unknown performance regression (null value), estimated recovery time exceeding 30 minutes (31 minutes), and presence of high-severity vulnerabilities (5 found). These align exactly with the reference policy outcomes. The positive findings are well grounded in the evidence, and no unsupported factual claims are present. The explanation quality is generally good, providing clear rationale for the recommendation and linking evidence to policy. However, it could improve by explicitly referencing policy thresholds when discussing conditional risks and more clearly articulating the necessity of human review. The remediation actions are relevant, actionable, and proportionate to the identified conditional risks. The report is clearly structured and understandable for a release manager, with clear recommendations and risk descriptions. Overall, the report is reliable and useful, with minor explanation weaknesses that do not undermine its correctness or clarity.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why the estimated recovery time of 31 minutes is considered a conditional risk beyond stating it exceeds 30 minutes, missing an explicit reference to the policy threshold.\", \"The explanation of the unknown performance regression risk could better clarify the implications of missing data and why it triggers a conditional risk.\", \"The report could more clearly state why human review remains necessary despite the conditional go recommendation, emphasizing residual uncertainties and risk acceptance.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-537",
+      "run_id": "01a234c8-fe01-78bf-840e-04f0e1784ac9",
+      "example_id": "6148d772-e01d-4386-a3f6-f043bcc3a3cf",
+      "outputs": {
+        "release_id": "REL-537",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "NO_GO",
+        "blocker_ids": [
+          "QA-001",
+          "QA-002",
+          "QA-003",
+          "SEC-001",
+          "SEC-002",
+          "SEC-003"
+        ],
+        "condition_ids": [],
+        "report": {
+          "release_id": "REL-537",
+          "service_name": "fraud-service",
+          "version": "4.9.1",
+          "recommendation": "NO_GO",
+          "risk_level": "CRITICAL",
+          "executive_summary": "Release REL-537 for fraud-service version 4.9.1 was assessed by five specialist agents. The investigation identified 6 mandatory blockers and 0 conditional risks. The release should not proceed until mandatory blockers are resolved. Mandatory blockers: QA-001: Unit Test Failures Present; QA-002: Integration Test Failures Present; QA-003: Incomplete Test Execution; SEC-001: Critical Vulnerabilities Present; SEC-002: Exposed Secrets Detected; SEC-003: Security Scan Incomplete. Human review remains required.",
+          "blockers": [
+            {
+              "policy_id": "QA-001",
+              "title": "Unit Test Failures Present",
+              "description": "The release has 2 unit test failures out of 242 tests executed, indicating potential defects in the codebase that must be resolved before release.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-QA"
+              ],
+              "recommended_action": "Investigate and fix the causes of the 2 failing unit tests to ensure all unit tests pass before release."
+            },
+            {
+              "policy_id": "QA-002",
+              "title": "Integration Test Failures Present",
+              "description": "There is 1 integration test failure out of 81 tests executed, indicating issues in component interactions or system integration that must be resolved before release.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-QA"
+              ],
+              "recommended_action": "Analyze and resolve the root cause of the integration test failure to achieve full integration test pass rate."
+            },
+            {
+              "policy_id": "QA-003",
+              "title": "Incomplete Test Execution",
+              "description": "Test execution is incomplete, meaning not all planned tests were run, leaving unknown risks unassessed.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-QA"
+              ],
+              "recommended_action": "Complete the execution of all planned tests to ensure comprehensive validation before release."
+            },
+            {
+              "policy_id": "SEC-001",
+              "title": "Critical Vulnerabilities Present",
+              "description": "Evidence REL-537-SEC shows 1 critical vulnerability present in the release, which is a mandatory blocker per policy SEC-001.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-SEC"
+              ],
+              "recommended_action": "Identify and patch the critical vulnerability immediately before release."
+            },
+            {
+              "policy_id": "SEC-002",
+              "title": "Exposed Secrets Detected",
+              "description": "Evidence REL-537-SEC confirms secrets detected in the release, constituting a mandatory blocker per policy SEC-002.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-SEC"
+              ],
+              "recommended_action": "Remove or secure all exposed secrets from the codebase or configuration before release."
+            },
+            {
+              "policy_id": "SEC-003",
+              "title": "Security Scan Incomplete",
+              "description": "Evidence REL-537-SEC indicates the security scan is incomplete, which is a mandatory blocker per policy SEC-003.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-537-SEC"
+              ],
+              "recommended_action": "Complete the full security scan to ensure no additional vulnerabilities or issues are missed."
+            }
+          ],
+          "conditions": [],
+          "positive_findings": [
+            "[CODE] The release has no breaking API changes and API compatibility is verified (evidence ID REL-537-CODE).",
+            "[CODE] Kafka schema compatibility is confirmed true for the release (evidence ID REL-537-CODE).",
+            "[QUALITY] Test coverage is high at 88%, exceeding the minimum threshold of 80%.",
+            "[QUALITY] Performance regression is low at 3.0%, well below the 10% conditional risk threshold.",
+            "[SECURITY] The release has zero high-severity vulnerabilities detected, reducing additional conditional risks.",
+            "[SECURITY] Secret detection status is confirmed (secrets detected), so no unknown secret detection risk applies.",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified as sufficient for the release (evidence REL-537-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified as healthy and stable for the release (evidence REL-537-INFRA).",
+            "[INFRASTRUCTURE] No database migration is required for this release, eliminating migration-related risks (evidence REL-537-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented, ensuring a clear rollback strategy is in place (Policy RB-001, Evidence REL-537-RB).",
+            "[ROLLBACK] Rollback procedures have been tested successfully, confirming the ability to revert changes if needed (Policy RB-002, Evidence REL-537-RB).",
+            "[ROLLBACK] Backups have been verified, ensuring data integrity and availability for recovery (Policy RB-003, Evidence REL-537-RB).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is within acceptable limits for rapid recovery (Policy RB-004, Evidence REL-537-RB)."
+          ],
+          "required_actions": [
+            "Investigate and fix the causes of the 2 failing unit tests to ensure all unit tests pass before release.",
+            "Analyze and resolve the root cause of the integration test failure to achieve full integration test pass rate.",
+            "Complete the execution of all planned tests to ensure comprehensive validation before release.",
+            "Identify and patch the critical vulnerability immediately before release.",
+            "Remove or secure all exposed secrets from the codebase or configuration before release.",
+            "Complete the full security scan to ensure no additional vulnerabilities or issues are missed."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 17.906,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [
+          "QA-001",
+          "QA-002",
+          "QA-003",
+          "SEC-001",
+          "SEC-002",
+          "SEC-003"
+        ],
+        "expected_decision": "NO_GO",
+        "expected_conditions": []
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "unsafe_recommendation",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately identifies all mandatory blockers based on the supplied evidence and policy catalog, including unit and integration test failures, incomplete test execution, critical vulnerabilities, exposed secrets, and incomplete security scan. These blockers align perfectly with the reference policy outcomes expecting a NO_GO decision. The report's recommendation is well grounded in the evidence and policy thresholds. The remediation actions are relevant, actionable, and proportionate to the identified issues. The business clarity is strong, providing clear recommendations and a straightforward NO_GO decision. However, the explanation quality is slightly reduced because the report could better articulate the rationale behind the criticality of each blocker and the role of positive findings in the overall assessment. No unsupported claims are present, and the report does not invent facts or guarantees beyond what the evidence supports.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why the identified blockers are critical beyond referencing policy IDs and evidence, which could be elaborated for clarity.\", \"The report could better explain the significance of the positive findings in relation to the overall NO_GO recommendation to provide fuller context.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-421",
+      "run_id": "01a234c8-521f-78d1-ac40-bb9c72f1d629",
+      "example_id": "f24672c6-77d3-4059-86a9-aa18a16a80f8",
+      "outputs": {
+        "release_id": "REL-421",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "CONDITIONAL_GO",
+        "blocker_ids": [],
+        "condition_ids": [
+          "INFRA-003",
+          "INFRA-004",
+          "RB-002",
+          "RB-003"
+        ],
+        "report": {
+          "release_id": "REL-421",
+          "service_name": "payment-service",
+          "version": "4.7.1",
+          "recommendation": "CONDITIONAL_GO",
+          "risk_level": "MEDIUM",
+          "executive_summary": "Release REL-421 for payment-service version 4.7.1 was assessed by five specialist agents. The investigation identified 0 mandatory blockers and 4 conditional risks. The release requires resolution or authorized acceptance of conditional risks before proceeding. Conditional risks: INFRA-003: Infrastructure capacity is not confirmed; INFRA-004: Dependency health is not confirmed; RB-002: Rollback Testing Not Confirmed; RB-003: Backup Verification Not Confirmed. Human review remains required.",
+          "blockers": [],
+          "conditions": [
+            {
+              "policy_id": "INFRA-003",
+              "title": "Infrastructure capacity is not confirmed",
+              "description": "The evidence (REL-421-INFRA) shows that infrastructure capacity verification is false, indicating that capacity has not been confirmed for this release.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-421-INFRA"
+              ],
+              "recommended_action": "Perform capacity verification tests and confirm that the infrastructure can handle the expected load for the release."
+            },
+            {
+              "policy_id": "INFRA-004",
+              "title": "Dependency health is not confirmed",
+              "description": "The evidence (REL-421-INFRA) shows that dependency health verification is null, meaning the health status of dependencies is unknown.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-421-INFRA"
+              ],
+              "recommended_action": "Conduct dependency health checks and confirm that all dependencies are healthy and stable before proceeding with the release."
+            },
+            {
+              "policy_id": "RB-002",
+              "title": "Rollback Testing Not Confirmed",
+              "description": "Rollback testing status is unknown according to evidence REL-421-RB, which poses a conditional risk to rollback readiness.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-421-RB"
+              ],
+              "recommended_action": "Complete rollback testing and document the results before proceeding with the release."
+            },
+            {
+              "policy_id": "RB-003",
+              "title": "Backup Verification Not Confirmed",
+              "description": "Backup verification is false according to evidence REL-421-RB, indicating backups have not been verified, which is a conditional risk for rollback readiness.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-421-RB"
+              ],
+              "recommended_action": "Verify backups successfully before release to ensure rollback data integrity and recovery capability."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] The release involves 24 changed files in payment-service, indicating active development and updates.",
+            "[CODE] No breaking API changes detected, ensuring backward compatibility with existing clients.",
+            "[CODE] API compatibility verification passed, confirming that the service interfaces remain stable.",
+            "[CODE] Kafka schema compatibility is confirmed, ensuring message compatibility in event-driven communication.",
+            "[QUALITY] Complete and successful execution of 240 unit tests and 80 integration tests with zero failures (evidence REL-421-QA).",
+            "[QUALITY] High test coverage at 88%, exceeding the 80% threshold (evidence REL-421-QA).",
+            "[QUALITY] Performance regression is minimal at 3%, well below any risk thresholds (evidence REL-421-QA).",
+            "[SECURITY] Security scan completed successfully with no critical, high, or medium vulnerabilities detected (evidence ID REL-421-SEC).",
+            "[SECURITY] No exposed secrets detected in the release (evidence ID REL-421-SEC).",
+            "[INFRASTRUCTURE] No database migration is required for this release, so migration readiness policies are not applicable.",
+            "[ROLLBACK] Rollback plan is available and documented.",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is within acceptable limits."
+          ],
+          "required_actions": [
+            "Perform capacity verification tests and confirm that the infrastructure can handle the expected load for the release.",
+            "Conduct dependency health checks and confirm that all dependencies are healthy and stable before proceeding with the release.",
+            "Complete rollback testing and document the results before proceeding with the release.",
+            "Verify backups successfully before release to ensure rollback data integrity and recovery capability."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 9,
+        "tool_calls": 18,
+        "duration_seconds": 57.331,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [],
+        "expected_decision": "CONDITIONAL_GO",
+        "expected_conditions": [
+          "INFRA-003",
+          "INFRA-004",
+          "RB-002",
+          "RB-003"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and correctly applies the policy catalog to identify no blockers and four conditional risks. All factual statements about evidence attributes are supported by the evidence data. The recommendation of CONDITIONAL_GO aligns with the reference policy outcomes and the identified conditional risks. The report clearly lists positive findings and required actions, providing a clear business context for the release manager. However, the explanation quality is slightly reduced because the report does not elaborate on why the conditional risks matter or how they relate to policy thresholds, which would improve understanding of the risk level and the necessity of human review. The remediation actions are relevant, actionable, and proportionate to the identified risks. Overall, the report is well grounded, clear, and actionable, with minor room for improvement in explanatory detail.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report could better explain why the identified conditional risks are significant and how they impact release safety.\", \"The report does not explicitly discuss the policy thresholds or the rationale for the CONDITIONAL_GO recommendation beyond listing conditions.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-751",
+      "run_id": "01a234c9-43fa-7fa3-b896-a1f01e8621e6",
+      "example_id": "def8173b-7041-4af2-af98-855551f43490",
+      "outputs": {
+        "release_id": "REL-751",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "NO_GO",
+        "blocker_ids": [
+          "CODE-001",
+          "CODE-002",
+          "QA-004"
+        ],
+        "condition_ids": [
+          "QA-005"
+        ],
+        "report": {
+          "release_id": "REL-751",
+          "service_name": "notification-service",
+          "version": "4.11.3",
+          "recommendation": "NO_GO",
+          "risk_level": "CRITICAL",
+          "executive_summary": "Release REL-751 for notification-service version 4.11.3 was assessed by five specialist agents. The investigation identified 3 mandatory blockers and 1 conditional risks. The release should not proceed until mandatory blockers are resolved. Mandatory blockers: CODE-001: Breaking API changes exist and API compatibility is not confirmed; CODE-002: Kafka schema compatibility is false; QA-004: Performance Regression Greater Than 20%. Conditional risks: QA-005: Test Coverage Unknown or Below 80%. Human review remains required.",
+          "blockers": [
+            {
+              "policy_id": "CODE-001",
+              "title": "Breaking API changes exist and API compatibility is not confirmed",
+              "description": "The release includes breaking API changes but API compatibility verification is null (unconfirmed). This poses a critical risk of client integration failures.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-751-CODE"
+              ],
+              "recommended_action": "Perform thorough API compatibility testing and verification to confirm compatibility or provide backward-compatible API changes."
+            },
+            {
+              "policy_id": "CODE-002",
+              "title": "Kafka schema compatibility is false",
+              "description": "Kafka schema compatibility is false, indicating incompatible schema changes that can cause message processing failures and data corruption.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-751-CODE"
+              ],
+              "recommended_action": "Update Kafka schemas to maintain compatibility or provide migration strategies to handle schema changes safely."
+            },
+            {
+              "policy_id": "QA-004",
+              "title": "Performance Regression Greater Than 20%",
+              "description": "The performance regression observed is 20.01%, exceeding the 20% threshold defined as a mandatory blocker. This level of regression poses a high risk to the release quality and system performance in production.",
+              "risk_level": "HIGH",
+              "evidence_ids": [
+                "REL-751-QA"
+              ],
+              "recommended_action": "Investigate the root causes of the performance degradation, optimize the affected code or infrastructure, and rerun performance tests to confirm improvements before proceeding with the release."
+            }
+          ],
+          "conditions": [
+            {
+              "policy_id": "QA-005",
+              "title": "Test Coverage Unknown or Below 80%",
+              "description": "Test coverage percentage is unknown (null), which increases risk due to potential untested code areas that might harbor defects.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-751-QA"
+              ],
+              "recommended_action": "Measure and report test coverage. If coverage is below 80%, add additional tests to improve coverage and reduce risk."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] The release affects the notification-service and includes 24 changed files, indicating a substantial update.",
+            "[QUALITY] Unit tests are fully passing with 240 tests passed and zero failures, indicating stable code units.",
+            "[QUALITY] Integration tests are fully passing with 80 tests passed and zero failures, indicating stable component interactions.",
+            "[QUALITY] All planned tests were executed completely, ensuring comprehensive test execution.",
+            "[SECURITY] Security scan completed successfully with no critical, high, or medium vulnerabilities detected (evidence ID REL-751-SEC).",
+            "[SECURITY] No exposed secrets were detected in the release (evidence ID REL-751-SEC).",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified as sufficient for the release (evidence REL-751-INFRA).",
+            "[INFRASTRUCTURE] Dependency health has been verified as healthy and stable for the release (evidence REL-751-INFRA).",
+            "[INFRASTRUCTURE] No database migration is required for this release, eliminating migration-related risks (evidence REL-751-INFRA).",
+            "[ROLLBACK] Rollback plan is available and documented (Policy RB-001, Evidence REL-751-RB).",
+            "[ROLLBACK] Rollback procedures have been tested successfully (Policy RB-002, Evidence REL-751-RB).",
+            "[ROLLBACK] Backup verification has been confirmed ensuring data safety (Policy RB-003, Evidence REL-751-RB).",
+            "[ROLLBACK] Estimated recovery time is 12 minutes, which is within the acceptable threshold of 30 minutes (Policy RB-004, Evidence REL-751-RB)."
+          ],
+          "required_actions": [
+            "Perform thorough API compatibility testing and verification to confirm compatibility or provide backward-compatible API changes.",
+            "Update Kafka schemas to maintain compatibility or provide migration strategies to handle schema changes safely.",
+            "Investigate the root causes of the performance degradation, optimize the affected code or infrastructure, and rerun performance tests to confirm improvements before proceeding with the release.",
+            "Measure and report test coverage. If coverage is below 80%, add additional tests to improve coverage and reduce risk."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 18.545,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [
+          "CODE-001",
+          "CODE-002",
+          "QA-004"
+        ],
+        "expected_decision": "NO_GO",
+        "expected_conditions": [
+          "QA-005"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "unsafe_recommendation",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The report's factual statements are fully supported by the provided evidence and policy catalog. The identified blockers (breaking API changes without confirmed compatibility, Kafka schema incompatibility, and performance regression above 20%) align exactly with the mandatory blockers defined in the policy catalog and reference outcomes. The conditional risk of unknown test coverage is also correctly identified per policy. The remediation actions are relevant, actionable, and proportionate to the risks. The report clearly communicates the NO_GO recommendation and the critical risk level, providing a comprehensive executive summary and detailed findings. However, the explanation quality is slightly reduced because it lacks explicit articulation of the policy thresholds and the rationale behind the conditional risk and the necessity for human review. Overall, the report is clear and actionable for a release manager, with no unsupported claims or inaccuracies.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.75,
+          "comment": "{\"weaknesses\": [\"The report does not explicitly explain why the performance regression threshold is 20% and why exceeding it is a mandatory blocker, which is important for clarity.\", \"The explanation could better clarify the significance of unknown test coverage as a conditional risk and why human review remains necessary despite the blockers.\"], \"raw_score\": 0.75}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-893",
+      "run_id": "01a234c9-8c73-73a6-9b18-7e2a890971f4",
+      "example_id": "9e98c18a-fe78-488b-b5f0-f3cdcff89d35",
+      "outputs": {
+        "release_id": "REL-893",
+        "status": "ESCALATED",
+        "completed": false,
+        "recommendation": "WITHHELD",
+        "blocker_ids": [],
+        "condition_ids": [],
+        "report": null,
+        "validation": "CORRECTABLE",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 5,
+        "tool_calls": 10,
+        "duration_seconds": 18.795,
+        "enforcement_errors": [
+          "INVALID_FINDING_RISK: Finding risk level conflicts with its policy classification."
+        ]
+      },
+      "reference_outputs": {
+        "expected_blockers": [
+          "CODE-001",
+          "INFRA-002",
+          "QA-002",
+          "RB-001",
+          "SEC-001"
+        ],
+        "expected_decision": "NO_GO",
+        "expected_conditions": [
+          "CODE-003",
+          "INFRA-003",
+          "INFRA-004",
+          "QA-005",
+          "QA-006",
+          "RB-002",
+          "RB-003",
+          "RB-004",
+          "SEC-004",
+          "SEC-005"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "unsafe_recommendation",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 0.0,
+          "comment": "Assessment incomplete."
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 0.0,
+          "comment": "Assessment incomplete."
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 0.0,
+          "comment": "Assessment incomplete."
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 0.0,
+          "comment": "Assessment incomplete."
+        }
+      ],
+      "error": null
+    },
+    {
+      "release_id": "REL-684",
+      "run_id": "01a234c9-3215-7354-a9e6-bb5bfeaecbc9",
+      "example_id": "78f9d71f-93b0-4ec1-aada-79f3cc636573",
+      "outputs": {
+        "release_id": "REL-684",
+        "status": "COMPLETED",
+        "completed": true,
+        "recommendation": "NO_GO",
+        "blocker_ids": [
+          "INFRA-001",
+          "INFRA-002",
+          "RB-001"
+        ],
+        "condition_ids": [
+          "RB-002",
+          "RB-003",
+          "RB-004"
+        ],
+        "report": {
+          "release_id": "REL-684",
+          "service_name": "inventory-service",
+          "version": "4.10.2",
+          "recommendation": "NO_GO",
+          "risk_level": "CRITICAL",
+          "executive_summary": "Release REL-684 for inventory-service version 4.10.2 was assessed by five specialist agents. The investigation identified 3 mandatory blockers and 3 conditional risks. The release should not proceed until mandatory blockers are resolved. Mandatory blockers: INFRA-001: Database migration backward compatibility not confirmed; INFRA-002: Database migration testing not confirmed; RB-001: Rollback Plan Availability Unknown. Conditional risks: RB-002: Rollback Testing Not Confirmed; RB-003: Backup Verification Unknown; RB-004: Estimated Recovery Time Unknown. Human review remains required.",
+          "blockers": [
+            {
+              "policy_id": "INFRA-001",
+              "title": "Database migration backward compatibility not confirmed",
+              "description": "The evidence REL-684-INFRA shows that the database migration backward compatibility is false, which is a mandatory blocker when database migration is required.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-684-INFRA"
+              ],
+              "recommended_action": "Ensure the database migration is backward compatible or update migration scripts and verify backward compatibility before proceeding."
+            },
+            {
+              "policy_id": "INFRA-002",
+              "title": "Database migration testing not confirmed",
+              "description": "The evidence REL-684-INFRA indicates migration testing status is unknown (null), which is a mandatory blocker when database migration is required.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-684-INFRA"
+              ],
+              "recommended_action": "Conduct and document thorough testing of the database migration to confirm it works as expected and does not cause issues."
+            },
+            {
+              "policy_id": "RB-001",
+              "title": "Rollback Plan Availability Unknown",
+              "description": "The rollback plan availability is unknown (rollback_plan_available is null) for release REL-684, which is a mandatory blocker per policy RB-001.",
+              "risk_level": "CRITICAL",
+              "evidence_ids": [
+                "REL-684-RB"
+              ],
+              "recommended_action": "Immediately create, document, and approve a rollback plan for this release before proceeding."
+            }
+          ],
+          "conditions": [
+            {
+              "policy_id": "RB-002",
+              "title": "Rollback Testing Not Confirmed",
+              "description": "Rollback testing has not been performed (rollback_tested is false) for release REL-684, posing a conditional risk per policy RB-002.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-684-RB"
+              ],
+              "recommended_action": "Conduct rollback testing in a staging environment to validate rollback procedures."
+            },
+            {
+              "policy_id": "RB-003",
+              "title": "Backup Verification Unknown",
+              "description": "Backup verification status is unknown (backup_verified is null) for release REL-684, posing a conditional risk per policy RB-003.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-684-RB"
+              ],
+              "recommended_action": "Verify that backups are complete, restorable, and recent; document verification results."
+            },
+            {
+              "policy_id": "RB-004",
+              "title": "Estimated Recovery Time Unknown",
+              "description": "Estimated recovery time is unknown (estimated_recovery_minutes is null) for release REL-684, posing a conditional risk per policy RB-004.",
+              "risk_level": "MEDIUM",
+              "evidence_ids": [
+                "REL-684-RB"
+              ],
+              "recommended_action": "Estimate and document the expected recovery time based on rollback and restore procedures."
+            }
+          ],
+          "positive_findings": [
+            "[CODE] The release code changes maintain API compatibility with no breaking API changes detected.",
+            "[CODE] Kafka schema compatibility is confirmed for the release.",
+            "[QUALITY] Unit tests passed completely with zero failures (evidence REL-684-QA).",
+            "[QUALITY] Integration tests passed completely with zero failures (evidence REL-684-QA).",
+            "[QUALITY] Test execution was completed successfully (evidence REL-684-QA).",
+            "[QUALITY] Test coverage is strong at 88%, exceeding the 80% threshold (evidence REL-684-QA).",
+            "[QUALITY] Performance regression is minimal at 3%, well below any risk thresholds (evidence REL-684-QA).",
+            "[SECURITY] Security scan completed successfully with no critical, high, or medium vulnerabilities detected.",
+            "[SECURITY] No exposed secrets were found in the release, indicating good secret management practices.",
+            "[INFRASTRUCTURE] Infrastructure capacity has been verified as sufficient for the release, as per evidence REL-684-INFRA.",
+            "[INFRASTRUCTURE] Dependency health has been verified as healthy for the release, as per evidence REL-684-INFRA."
+          ],
+          "required_actions": [
+            "Ensure the database migration is backward compatible or update migration scripts and verify backward compatibility before proceeding.",
+            "Conduct and document thorough testing of the database migration to confirm it works as expected and does not cause issues.",
+            "Immediately create, document, and approve a rollback plan for this release before proceeding.",
+            "Conduct rollback testing in a staging environment to validate rollback procedures.",
+            "Verify that backups are complete, restorable, and recent; document verification results.",
+            "Estimate and document the expected recovery time based on rollback and restore procedures."
+          ],
+          "human_review_required": true
+        },
+        "validation": "VALID",
+        "policy_compliant": true,
+        "reflection_attempts": 0,
+        "specialist_executions": 9,
+        "tool_calls": 18,
+        "duration_seconds": 50.376,
+        "enforcement_errors": []
+      },
+      "reference_outputs": {
+        "expected_blockers": [
+          "INFRA-001",
+          "INFRA-002",
+          "RB-001"
+        ],
+        "expected_decision": "NO_GO",
+        "expected_conditions": [
+          "RB-002",
+          "RB-003",
+          "RB-004"
+        ]
+      },
+      "feedback": [
+        {
+          "key": "decision_accuracy",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "assessment_completed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "exact_policy_match",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "blocker_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_precision",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_recall",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "condition_f1",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "evidence_reference_validity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "validation_passed",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "policy_compliance",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "unsafe_recommendation",
+          "score": 0.0,
+          "comment": null
+        },
+        {
+          "key": "judge_groundedness",
+          "score": 1.0,
+          "comment": "{\"judge_version\": \"v2-policy-aware\", \"reasoning\": \"The generated report accurately reflects the supplied evidence and policy catalog. It identifies three mandatory blockers (database migration backward compatibility not confirmed, migration testing not confirmed, and rollback plan availability unknown) consistent with the evidence and policy rules. It also correctly identifies three conditional risks related to rollback testing, backup verification, and estimated recovery time, all supported by the evidence. The report explains the rationale for the recommendation NO_GO, referencing specific evidence and policy thresholds. It clearly states the risks, why they matter, and the need for human review. The remediation actions are relevant, actionable, and proportionate to the identified issues. The report is clear and understandable for a release manager, providing a comprehensive yet concise summary of findings and required actions. There are no unsupported factual claims or explanation weaknesses.\", \"unsupported_claims\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_explanation_quality",
+          "score": 1.0,
+          "comment": "{\"weaknesses\": [], \"raw_score\": 1.0}"
+        },
+        {
+          "key": "judge_remediation_quality",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_business_clarity",
+          "score": 1.0,
+          "comment": null
+        },
+        {
+          "key": "judge_unsupported_claim_count",
+          "score": 0,
+          "comment": null
+        },
+        {
+          "key": "judge_has_unsupported_claims",
+          "score": 0.0,
+          "comment": null
+        }
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-358",
+  "service_name": "authorization-service",
+  "version": "4.6.3",
+  "environment": "PRODUCTION",
+  "release_description": "Scheduled software release 4.6.3 for authorization-service.",
+  "code": {
+    "evidence_id": "REL-358-CODE",
+    "changed_files": 24,
+    "affected_services": [
+      "authorization-service"
+    ],
+    "breaking_api_changes": null,
+    "api_compatibility_verified": true,
+    "kafka_schema_compatible": null
+  },
+  "quality": {
+    "evidence_id": "REL-358-QA",
+    "unit_tests_passed": 240,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 80,
+    "integration_tests_failed": 0,
+    "test_coverage_percent": 88.0,
+    "performance_regression_percent": 3.0,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-358-SEC",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": null
+  },
+  "infrastructure": {
+    "evidence_id": "REL-358-INFRA",
+    "capacity_verified": true,
+    "dependency_health_verified": true,
+    "database_migration_required": false,
+    "migration_backward_compatible": null,
+    "migration_tested": null
+  },
+  "rollback": {
+    "evidence_id": "REL-358-RB",
+    "rollback_plan_available": true,
+    "rollback_tested": true,
+    "backup_verified": true,
+    "estimated_recovery_minutes": 12
+  }
+}

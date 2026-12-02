@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-259",
+  "service_name": "notification-service",
+  "version": "4.4.1",
+  "environment": "PRODUCTION",
+  "release_description": "Scheduled software release 4.4.1 for notification-service.",
+  "code": {
+    "evidence_id": "REL-259-CODE",
+    "changed_files": 24,
+    "affected_services": [
+      "notification-service"
+    ],
+    "breaking_api_changes": false,
+    "api_compatibility_verified": null,
+    "kafka_schema_compatible": true
+  },
+  "quality": {
+    "evidence_id": "REL-259-QA",
+    "unit_tests_passed": 240,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 80,
+    "integration_tests_failed": 0,
+    "test_coverage_percent": 88.0,
+    "performance_regression_percent": 3.0,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-259-SEC",
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": false
+  },
+  "infrastructure": {
+    "evidence_id": "REL-259-INFRA",
+    "capacity_verified": true,
+    "dependency_health_verified": true,
+    "database_migration_required": false,
+    "migration_backward_compatible": false,
+    "migration_tested": false
+  },
+  "rollback": {
+    "evidence_id": "REL-259-RB",
+    "rollback_plan_available": true,
+    "rollback_tested": true,
+    "backup_verified": true,
+    "estimated_recovery_minutes": 12
+  }
+}

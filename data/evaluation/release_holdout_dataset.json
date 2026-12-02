@@ -1,0 +1,789 @@
+[
+  {
+    "example_id": "HOLDOUT-REL-147",
+    "description": "Holdout assessment for REL-147",
+    "inputs": {
+      "release": {
+        "release_id": "REL-147",
+        "service_name": "payment-service",
+        "version": "4.1.7",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.1.7 for payment-service.",
+        "code": {
+          "evidence_id": "REL-147-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-147-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 80.0,
+          "performance_regression_percent": 10.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-147-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-147-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-147-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 30
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-183",
+    "description": "Holdout assessment for REL-183",
+    "inputs": {
+      "release": {
+        "release_id": "REL-183",
+        "service_name": "customer-service",
+        "version": "4.2.3",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.2.3 for customer-service.",
+        "code": {
+          "evidence_id": "REL-183-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": true,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-183-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-183-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-183-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": true,
+          "migration_backward_compatible": true,
+          "migration_tested": true
+        },
+        "rollback": {
+          "evidence_id": "REL-183-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-216",
+    "description": "Holdout assessment for REL-216",
+    "inputs": {
+      "release": {
+        "release_id": "REL-216",
+        "service_name": "inventory-service",
+        "version": "4.3.2",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.3.2 for inventory-service.",
+        "code": {
+          "evidence_id": "REL-216-CODE",
+          "changed_files": 350,
+          "affected_services": [
+            "inventory-service",
+            "payment-service",
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-216-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-216-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 8,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-216-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-216-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-259",
+    "description": "Holdout assessment for REL-259",
+    "inputs": {
+      "release": {
+        "release_id": "REL-259",
+        "service_name": "notification-service",
+        "version": "4.4.1",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.4.1 for notification-service.",
+        "code": {
+          "evidence_id": "REL-259-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": null,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-259-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-259-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-259-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": false,
+          "migration_tested": false
+        },
+        "rollback": {
+          "evidence_id": "REL-259-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "GO",
+      "expected_blockers": [],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-312",
+    "description": "Holdout assessment for REL-312",
+    "inputs": {
+      "release": {
+        "release_id": "REL-312",
+        "service_name": "fraud-service",
+        "version": "4.5.2",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.5.2 for fraud-service.",
+        "code": {
+          "evidence_id": "REL-312-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-312-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 79.99,
+          "performance_regression_percent": 20.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-312-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-312-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-312-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "QA-005",
+        "QA-006"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-358",
+    "description": "Holdout assessment for REL-358",
+    "inputs": {
+      "release": {
+        "release_id": "REL-358",
+        "service_name": "authorization-service",
+        "version": "4.6.3",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.6.3 for authorization-service.",
+        "code": {
+          "evidence_id": "REL-358-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": null,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": null
+        },
+        "quality": {
+          "evidence_id": "REL-358-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-358-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": null
+        },
+        "infrastructure": {
+          "evidence_id": "REL-358-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-358-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "CODE-003",
+        "SEC-005"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-421",
+    "description": "Holdout assessment for REL-421",
+    "inputs": {
+      "release": {
+        "release_id": "REL-421",
+        "service_name": "payment-service",
+        "version": "4.7.1",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.7.1 for payment-service.",
+        "code": {
+          "evidence_id": "REL-421-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "payment-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-421-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-421-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-421-INFRA",
+          "capacity_verified": false,
+          "dependency_health_verified": null,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-421-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": null,
+          "backup_verified": false,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "INFRA-003",
+        "INFRA-004",
+        "RB-002",
+        "RB-003"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-476",
+    "description": "Holdout assessment for REL-476",
+    "inputs": {
+      "release": {
+        "release_id": "REL-476",
+        "service_name": "customer-service",
+        "version": "4.8.2",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.8.2 for customer-service.",
+        "code": {
+          "evidence_id": "REL-476-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "customer-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-476-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": null,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-476-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 5,
+          "medium_vulnerabilities": 12,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-476-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-476-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 31
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "CONDITIONAL_GO",
+      "expected_blockers": [],
+      "expected_conditions": [
+        "QA-006",
+        "RB-004",
+        "SEC-004"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-537",
+    "description": "Holdout assessment for REL-537",
+    "inputs": {
+      "release": {
+        "release_id": "REL-537",
+        "service_name": "fraud-service",
+        "version": "4.9.1",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.9.1 for fraud-service.",
+        "code": {
+          "evidence_id": "REL-537-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "fraud-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-537-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 2,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 1,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": false
+        },
+        "security": {
+          "evidence_id": "REL-537-SEC",
+          "critical_vulnerabilities": 1,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": false,
+          "secrets_detected": true
+        },
+        "infrastructure": {
+          "evidence_id": "REL-537-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-537-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "QA-001",
+        "QA-002",
+        "QA-003",
+        "SEC-001",
+        "SEC-002",
+        "SEC-003"
+      ],
+      "expected_conditions": []
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-684",
+    "description": "Holdout assessment for REL-684",
+    "inputs": {
+      "release": {
+        "release_id": "REL-684",
+        "service_name": "inventory-service",
+        "version": "4.10.2",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.10.2 for inventory-service.",
+        "code": {
+          "evidence_id": "REL-684-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "inventory-service"
+          ],
+          "breaking_api_changes": false,
+          "api_compatibility_verified": true,
+          "kafka_schema_compatible": true
+        },
+        "quality": {
+          "evidence_id": "REL-684-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": 88.0,
+          "performance_regression_percent": 3.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-684-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-684-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": true,
+          "migration_backward_compatible": false,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-684-RB",
+          "rollback_plan_available": null,
+          "rollback_tested": false,
+          "backup_verified": null,
+          "estimated_recovery_minutes": null
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "INFRA-001",
+        "INFRA-002",
+        "RB-001"
+      ],
+      "expected_conditions": [
+        "RB-002",
+        "RB-003",
+        "RB-004"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-751",
+    "description": "Holdout assessment for REL-751",
+    "inputs": {
+      "release": {
+        "release_id": "REL-751",
+        "service_name": "notification-service",
+        "version": "4.11.3",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.11.3 for notification-service.",
+        "code": {
+          "evidence_id": "REL-751-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "notification-service"
+          ],
+          "breaking_api_changes": true,
+          "api_compatibility_verified": null,
+          "kafka_schema_compatible": false
+        },
+        "quality": {
+          "evidence_id": "REL-751-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 0,
+          "test_coverage_percent": null,
+          "performance_regression_percent": 20.01,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-751-SEC",
+          "critical_vulnerabilities": 0,
+          "high_vulnerabilities": 0,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": false
+        },
+        "infrastructure": {
+          "evidence_id": "REL-751-INFRA",
+          "capacity_verified": true,
+          "dependency_health_verified": true,
+          "database_migration_required": false,
+          "migration_backward_compatible": null,
+          "migration_tested": null
+        },
+        "rollback": {
+          "evidence_id": "REL-751-RB",
+          "rollback_plan_available": true,
+          "rollback_tested": true,
+          "backup_verified": true,
+          "estimated_recovery_minutes": 12
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "CODE-001",
+        "CODE-002",
+        "QA-004"
+      ],
+      "expected_conditions": [
+        "QA-005"
+      ]
+    }
+  },
+  {
+    "example_id": "HOLDOUT-REL-893",
+    "description": "Holdout assessment for REL-893",
+    "inputs": {
+      "release": {
+        "release_id": "REL-893",
+        "service_name": "authorization-service",
+        "version": "4.12.1",
+        "environment": "PRODUCTION",
+        "release_description": "Scheduled software release 4.12.1 for authorization-service.",
+        "code": {
+          "evidence_id": "REL-893-CODE",
+          "changed_files": 24,
+          "affected_services": [
+            "authorization-service"
+          ],
+          "breaking_api_changes": true,
+          "api_compatibility_verified": false,
+          "kafka_schema_compatible": null
+        },
+        "quality": {
+          "evidence_id": "REL-893-QA",
+          "unit_tests_passed": 240,
+          "unit_tests_failed": 0,
+          "integration_tests_passed": 80,
+          "integration_tests_failed": 4,
+          "test_coverage_percent": 72.0,
+          "performance_regression_percent": 15.0,
+          "test_execution_completed": true
+        },
+        "security": {
+          "evidence_id": "REL-893-SEC",
+          "critical_vulnerabilities": 2,
+          "high_vulnerabilities": 4,
+          "medium_vulnerabilities": 0,
+          "scan_completed": true,
+          "secrets_detected": null
+        },
+        "infrastructure": {
+          "evidence_id": "REL-893-INFRA",
+          "capacity_verified": null,
+          "dependency_health_verified": false,
+          "database_migration_required": true,
+          "migration_backward_compatible": true,
+          "migration_tested": false
+        },
+        "rollback": {
+          "evidence_id": "REL-893-RB",
+          "rollback_plan_available": false,
+          "rollback_tested": false,
+          "backup_verified": false,
+          "estimated_recovery_minutes": 45
+        }
+      }
+    },
+    "outputs": {
+      "expected_decision": "NO_GO",
+      "expected_blockers": [
+        "CODE-001",
+        "INFRA-002",
+        "QA-002",
+        "RB-001",
+        "SEC-001"
+      ],
+      "expected_conditions": [
+        "CODE-003",
+        "INFRA-003",
+        "INFRA-004",
+        "QA-005",
+        "QA-006",
+        "RB-002",
+        "RB-003",
+        "RB-004",
+        "SEC-004",
+        "SEC-005"
+      ]
+    }
+  }
+]

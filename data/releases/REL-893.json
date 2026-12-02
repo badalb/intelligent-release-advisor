@@ -1,0 +1,50 @@
+{
+  "release_id": "REL-893",
+  "service_name": "authorization-service",
+  "version": "4.12.1",
+  "environment": "PRODUCTION",
+  "release_description": "Scheduled software release 4.12.1 for authorization-service.",
+  "code": {
+    "evidence_id": "REL-893-CODE",
+    "changed_files": 24,
+    "affected_services": [
+      "authorization-service"
+    ],
+    "breaking_api_changes": true,
+    "api_compatibility_verified": false,
+    "kafka_schema_compatible": null
+  },
+  "quality": {
+    "evidence_id": "REL-893-QA",
+    "unit_tests_passed": 240,
+    "unit_tests_failed": 0,
+    "integration_tests_passed": 80,
+    "integration_tests_failed": 4,
+    "test_coverage_percent": 72.0,
+    "performance_regression_percent": 15.0,
+    "test_execution_completed": true
+  },
+  "security": {
+    "evidence_id": "REL-893-SEC",
+    "critical_vulnerabilities": 2,
+    "high_vulnerabilities": 4,
+    "medium_vulnerabilities": 0,
+    "scan_completed": true,
+    "secrets_detected": null
+  },
+  "infrastructure": {
+    "evidence_id": "REL-893-INFRA",
+    "capacity_verified": null,
+    "dependency_health_verified": false,
+    "database_migration_required": true,
+    "migration_backward_compatible": true,
+    "migration_tested": false
+  },
+  "rollback": {
+    "evidence_id": "REL-893-RB",
+    "rollback_plan_available": false,
+    "rollback_tested": false,
+    "backup_verified": false,
+    "estimated_recovery_minutes": 45
+  }
+}
